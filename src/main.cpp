@@ -20,6 +20,12 @@
 
 #include <Wire.h>
 
+
+// -------  config  -----------------------------------------------
+
+#define PS4_CONTROLLER_MAC_ADDR "10:20:30:40:50:62"
+
+
 // -------  defines -----------------------------------------------
 
 #define TRUE                            true
@@ -301,7 +307,7 @@ void setup()
     oneSecFlag = FALSE; 
     qSecFlag = FALSE;
     tenMSecFlag = FALSE; 
-    PS4.begin("10:20:30:40:50:62");
+    PS4.begin(PS4_CONTROLLER_MAC_ADDR);
 
 
     printf("ready!\n");
